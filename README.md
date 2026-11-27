@@ -97,7 +97,7 @@ Halaman yang muncul ketika alamat URL yang dibuka tidak terdaftar.
 
 ### 7. Build Production
 
-![Build berhasil](screenshot/7.testbuild.png)
+![Build berhasil](screenshot/7.tesbuild.png)
 
 Screenshot terminal saat proses build project dijalankan untuk mengecek apakah project siap dibuat ke versi production.
 
